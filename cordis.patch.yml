@@ -1,0 +1,10 @@
+# 这个补丁只插一行：Host 侧的入口。
+#
+# 逻辑全在浏览器半侧（client.js）。之所以还要一行 Host，是因为
+# dsh-client-modules 只把客户端半侧挂在「说明符恰为裸包名」的 Loader 行上——
+# 没有这一行，client.js 根本不会被加载。
+#
+# name 必须是裸包名，不能写成 dsh-composer-resize/client。
+- insert:
+    - id: composer-resize
+      name: dsh-composer-resize
