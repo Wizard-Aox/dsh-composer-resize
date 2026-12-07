@@ -4,6 +4,22 @@
   "description": "拖动输入框顶边自由调整高度，双击复位",
   "type": "module",
   "license": "MIT",
+  "author": "Wizard_Aox",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wizard-Aox/dsh-composer-resize.git"
+  },
+  "homepage": "https://github.com/Wizard-Aox/dsh-composer-resize#readme",
+  "bugs": {
+    "url": "https://github.com/Wizard-Aox/dsh-composer-resize/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "composer",
+    "ui"
+  ],
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
